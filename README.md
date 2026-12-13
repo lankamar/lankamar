@@ -11,7 +11,7 @@ Busco que la tecnología resuelva problemas concretos de un hospital universitar
 
 > 🎓 Diplomatura en Inteligencia Artificial y Prácticas de Enseñanza — [CITEP-UBA](https://lankamar.github.io/credenciales/diplomatura-ia-citep-2026/)
 >
-> 📄 Dos publicaciones con DOI en Zenodo ([software](https://doi.org/10.5281/zenodo.24326145) · [preprint](https://doi.org/10.5281/zenodo.18904437))
+> 📄 Dos publicaciones con DOI en Zenodo ([software](https://doi.org/10.5281/zenodo.24326145) · [preprint](https://doi.org/10.5281/zenodo.24268720))
 >
 > ✅ Más de 300 credenciales de formación continua, con [verificación pública](https://lankamar.github.io/credenciales/)
 >
@@ -32,7 +32,7 @@ Busco que la tecnología resuelva problemas concretos de un hospital universitar
 ## Publicaciones
 
 - Lancry Kamycki, M. O. (2026). *Cardiac ECG Simulator: Arquitectura electrofisiológica en tres capas y marco pedagógico de simulación clínica* (Versión 2.0.0). Zenodo. https://doi.org/10.5281/zenodo.24326145
-- Lancry Kamycki, M. O. (2026). *Pragmatic alignment of large language models through intensity-weighted feedback markers* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.18904437
+- Lancry Kamycki, M. O. (2026). *Pragmatic alignment of large language models through intensity-weighted feedback markers: An empirical field study* (Versión 2.0.0) [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24268720
 
 ## Proyectos
 
@@ -68,7 +68,7 @@ Artefacto pedagógico del Atelier CITEP-UBA sobre deforestación, Chagas y leish
 | Proyecto | Qué resuelve | Evidencia |
 |---|---|---|
 | **[ECG Simulator](https://github.com/lankamar/ecg-simulator)** | Simulador web de arritmias con 12 derivaciones para entrenamiento de enfermería | [demo](https://ecg-simulator2.vercel.app) |
-| **[Pragmatic LLM Alignment](https://github.com/lankamar/pragmatic-llm-alignment)** | Alineamiento pragmático de modelos de lenguaje mediante marcadores de retroalimentación | [preprint](https://doi.org/10.5281/zenodo.18904437) |
+| **[Pragmatic LLM Alignment](https://github.com/lankamar/pragmatic-llm-alignment)** | Alineamiento pragmático de modelos de lenguaje mediante marcadores de retroalimentación | [preprint](https://doi.org/10.5281/zenodo.24268720) |
 | **[Nurse Eval AI](https://github.com/lankamar/nurse-eval-ai)** | Evaluación del desempeño de enfermería asistida por IA conversacional | repositorio |
 | **[Anonimizador clínico](https://github.com/lankamar/anonimizador-clinico)** | Anonimización local de datos clínicos, compatible con la Ley 25.326 | repositorio |
 | **[Lector Alonso](https://github.com/lankamar/lector-alonso)** | Extensión de Chrome que lee en voz alta selecciones, documentos y OCR, sin nube | repositorio |
