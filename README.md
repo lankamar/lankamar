@@ -71,7 +71,7 @@ Artefacto pedagógico del Atelier CITEP-UBA sobre deforestación, Chagas y leish
 | **[Pragmatic LLM Alignment](https://github.com/lankamar/pragmatic-llm-alignment)** | Alineamiento pragmático de modelos de lenguaje mediante marcadores de retroalimentación | [preprint](https://doi.org/10.5281/zenodo.24268720) |
 | **[Nurse Eval AI](https://github.com/lankamar/nurse-eval-ai)** | Prototipo de evaluación del desempeño de enfermería guiada por un chatbot, con rúbrica de 25 ítems y PDF verificable | repositorio |
 | **[Anonimizador clínico](https://github.com/lankamar/anonimizador-clinico)** | Anonimizador clínico local sin IA: motor de reglas en Python con pruebas y app web que procesa en el navegador (Ley 25.326) | [demo](https://lankamar.github.io/anonimizador-clinico/) |
-| **[Lector Alonso](https://github.com/lankamar/lector-alonso)** | Extensión de Chrome que lee en voz alta selecciones, documentos y OCR, sin nube | repositorio |
+| **[Lector Alonso](https://github.com/lankamar/lector-alonso)** | Extensión de Chrome que lee en voz alta selecciones, documentos y OCR de la pestaña, sin clave de API | repositorio |
 | **[SiBIC](https://github.com/lankamar/simulador-bic)** | Simulador de bombas de infusión continua para practicar medicación segura | repositorio |
 
 ## Formación
